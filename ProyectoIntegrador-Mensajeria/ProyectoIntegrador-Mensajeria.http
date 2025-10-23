@@ -1,0 +1,6 @@
+@ProyectoIntegrador_Mensajeria_HostAddress = http://localhost:5116
+
+GET {{ProyectoIntegrador_Mensajeria_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

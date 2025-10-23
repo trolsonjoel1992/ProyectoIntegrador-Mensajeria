@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ProyectoIntegrador-Mensajeria.AppHost/ProyectoIntegrador-Mensajeria.AppHost.csproj" />
+  <Project Path="ProyectoIntegrador-Mensajeria.ServiceDefaults/ProyectoIntegrador-Mensajeria.ServiceDefaults.csproj" />
+  <Project Path="ProyectoIntegrador-Mensajeria/ProyectoIntegrador-Mensajeria.csproj" />
+</Solution>
